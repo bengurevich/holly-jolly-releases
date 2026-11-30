@@ -1,4 +1,4 @@
-# Holly Jolly Craft: launcher and packs
+# Holly Jolly Craft: launchers and packs
 
 Holly Jolly Craft is a private, modded Minecraft: Java Edition server (1.21.1, Fabric) that a group of friends plays
 on, with our own mods for winter games, basketball, chess, a gym and an in-game phone.
